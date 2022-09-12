@@ -1,8 +1,8 @@
-**Wiki**
+## **Wiki**
 
-* [Home](https://github.com/HaiderAbasi/ROS2-Path-Planning-and-Maze-Solving/wiki)
+* [**Home**](https://github.com/HaiderAbasi/ROS2-Path-Planning-and-Maze-Solving/wiki)
 
 
-**Installation**
+## **Installation**
 
-* [Ubuntu-20.04](https://github.com/HaiderAbasi/ROS2-Path-Planning-and-Maze-Solving/wiki)
+* [**Ubuntu-20.04**](https://github.com/HaiderAbasi/ROS2-Path-Planning-and-Maze-Solving/wiki)
