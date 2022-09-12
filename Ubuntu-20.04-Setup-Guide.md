@@ -1,18 +1,16 @@
+----
 
-## ⚡ Using this Repository (Ubuntu)
-----
-#### **Required Modules**
-* Commands to install each required module.
-  * **[ROS2 & OpenCV Dependencies](https://www.udemy.com/course/ros2-path-planning-and-maze-solving-with-computer-vision/learn/lecture/31984208#content)**
-----
-#### **Setting Up Package (Video)**
+### **⚡ Using this Repository (Video)**
 * Follow along with the video tutorial from the author to setup the project.
   * **[[How to Run the Project]](https://www.udemy.com/course/ros2-path-planning-and-maze-solving-with-computer-vision/learn/lecture/32071478#content)**
+----
+### **⚡ Using this Repository (Steps)**
 
-### _Or_
-
-#### **Setting Up Package**
- * Clone the repository in you Home folder
+#### **1) Required Modules**
+* Install the required modules using the terminal.
+  * **[ROS2 & OpenCV Dependencies](https://www.udemy.com/course/ros2-path-planning-and-maze-solving-with-computer-vision/learn/lecture/31984208#content)**
+#### **2) Setting Up Package**
+ * Clone the repository in your Home folder
 ```
 git clone https://github.com/HaiderAbasi/ROS2-Path-Planning-and-Maze-Solving.git
 ```
@@ -22,7 +20,7 @@ cd /path/to/ROS2-Path-Planning-and-Maze-Solving/path_planning_ws
 ```
 * Source your ROS2 installation to build workspaces
 ```
-$ source /opt/ros/foxy/setup.bash
+source /opt/ros/foxy/setup.bash
 ```
 * Perform Colcon Build ( source ~/opt.ros )
 ```
