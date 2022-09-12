@@ -34,4 +34,17 @@ source ~/ROS2-Path-Planning-and-Maze-Solving/path_planning_ws/install/setup.bash
  ```
   echo "source ~/ROS2-Path-Planning-and-Maze-Solving/path_planning_ws/install/setup.bash" >> ~/.bashrc
  ```
-  **NOTE:** This upper command is going to add the source file path into your ~/.bashrc file ( Only perform it ONCE and you know what you are doing).This will save your time when running things from the Workspace
+  > **NOTE:** This upper command is going to add the source file path into your ~/.bashrc file ( Only perform it ONCE and you know what you are doing).This will save your time when running things from the Workspace
+
+* Launch the ROS2 Simulation (Mazebot).
+ ```
+  ros2 launch maze_bot maze_1_robot_camera.launch.py
+ ```
+* Open a new Terminal (Ctrl+Shift+T), then source the workspace again.
+ ```
+  source ~/ROS2-Path-Planning-and-Maze-Solving/path_planning_ws/install/setup.bash
+ ```
+* Finally, Run the maze solver 👍.
+ ```
+  ros2 run maze_bot maze_solver
+ ```
