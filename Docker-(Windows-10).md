@@ -3,7 +3,7 @@
 #### Pre-Requisites:
 - Get Docker desktop installed and running by following this [Guide](https://docs.docker.com/desktop/install/windows-install/)
 - Ensure WSL-2 is installed or upgraded from WSL-1 (if you have older version).
-- Install VcXsrv Windows X Server from this [link](https://sourceforge.net/projects/vcxsrv/) 
+- **Install and run** VcXsrv Windows X Server from this [link](https://sourceforge.net/projects/vcxsrv/) 
    > **Required** for Graphic Applications to run on Windows **(e.g. Gazebo)**
 
 #### Project Setup:
