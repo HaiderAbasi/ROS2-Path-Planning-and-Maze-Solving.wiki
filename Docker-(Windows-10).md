@@ -5,6 +5,12 @@
 - Ensure WSL-2 is installed or upgraded from WSL-1 (if you have older version).
 - **Install and run** VcXsrv Windows X Server from this [link](https://sourceforge.net/projects/vcxsrv/) 
    > **Required** for Graphic Applications to run on Windows **(e.g. Gazebo)**
+   - (After Installing): Run **xlaunch** inside (C:\Program Files\VcXsrv)
+   - Keeping Multiple Windows, **Set Display number to 0**, Click next
+   - Click next again (Keeping default values)
+   - In Extra settings: **Uncheck** native opengl + **Check** Disable access control
+   - Click next and **Save Configuration for running without needing to configure again.**
+   - Click Finish and XServer is launched (y)
 
 #### Project Setup:
 <!--
